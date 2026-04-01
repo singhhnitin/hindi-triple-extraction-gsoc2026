@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "sentence": "ताजमहल का निर्माण शाहजहाँ ने करवाया था।",
+    "gold": {"subject": "ताजमहल", "predicate": "dbo:builder", "object": "शाहजहाँ"}
+  },
+  {
+    "id": 2,
+    "sentence": "अमिताभ बच्चन का जन्म इलाहाबाद में हुआ था।",
+    "gold": {"subject": "अमिताभ बच्चन", "predicate": "dbo:birthPlace", "object": "इलाहाबाद"}
+  },
+  {
+    "id": 3,
+    "sentence": "भारत की राजधानी नई दिल्ली है।",
+    "gold": {"subject": "भारत", "predicate": "dbo:capital", "object": "नई दिल्ली"}
+  },
+  {
+    "id": 4,
+    "sentence": "सचिन तेंदुलकर मुंबई में पैदा हुए थे।",
+    "gold": {"subject": "सचिन तेंदुलकर", "predicate": "dbo:birthPlace", "object": "मुंबई"}
+  },
+  {
+    "id": 5,
+    "sentence": "महात्मा गांधी का जन्म पोरबंदर में हुआ था।",
+    "gold": {"subject": "महात्मा गांधी", "predicate": "dbo:birthPlace", "object": "पोरबंदर"}
+  },
+  {
+    "id": 6,
+    "sentence": "रवींद्रनाथ टैगोर का जन्म कोलकाता में हुआ था।",
+    "gold": {"subject": "रवींद्रनाथ टैगोर", "predicate": "dbo:birthPlace", "object": "कोलकाता"}
+  },
+  {
+    "id": 7,
+    "sentence": "लता मंगेशकर इंदौर में पैदा हुई थीं।",
+    "gold": {"subject": "लता मंगेशकर", "predicate": "dbo:birthPlace", "object": "इंदौर"}
+  },
+  {
+    "id": 8,
+    "sentence": "नरेंद्र मोदी का जन्म वडनगर में हुआ था।",
+    "gold": {"subject": "नरेंद्र मोदी", "predicate": "dbo:birthPlace", "object": "वडनगर"}
+  },
+  {
+    "id": 9,
+    "sentence": "लाल किले का निर्माण शाहजहाँ ने किया था।",
+    "gold": {"subject": "लाल किला", "predicate": "dbo:builder", "object": "शाहजहाँ"}
+  },
+  {
+    "id": 10,
+    "sentence": "कुतुब मीनार का निर्माण कुतुबुद्दीन ऐबक ने शुरू किया था।",
+    "gold": {"subject": "कुतुब मीनार", "predicate": "dbo:builder", "object": "कुतुबुद्दीन ऐबक"}
+  },
+  {
+    "id": 11,
+    "sentence": "उत्तर प्रदेश की राजधानी लखनऊ है।",
+    "gold": {"subject": "उत्तर प्रदेश", "predicate": "dbo:capital", "object": "लखनऊ"}
+  },
+  {
+    "id": 12,
+    "sentence": "राजस्थान की राजधानी जयपुर है।",
+    "gold": {"subject": "राजस्थान", "predicate": "dbo:capital", "object": "जयपुर"}
+  },
+  {
+    "id": 13,
+    "sentence": "अरुंधती रॉय एक भारतीय लेखिका हैं।",
+    "gold": {"subject": "अरुंधती रॉय", "predicate": "dbo:occupation", "object": "लेखिका"}
+  },
+  {
+    "id": 14,
+    "sentence": "विराट कोहली एक भारतीय क्रिकेटर हैं।",
+    "gold": {"subject": "विराट कोहली", "predicate": "dbo:occupation", "object": "क्रिकेटर"}
+  },
+  {
+    "id": 15,
+    "sentence": "अभिषेक बच्चन की पत्नी ऐश्वर्या राय हैं।",
+    "gold": {"subject": "अभिषेक बच्चन", "predicate": "dbo:spouse", "object": "ऐश्वर्या राय"}
+  },
+  {
+    "id": 16,
+    "sentence": "शाहरुख खान की पत्नी गौरी खान हैं।",
+    "gold": {"subject": "शाहरुख खान", "predicate": "dbo:spouse", "object": "गौरी खान"}
+  },
+  {
+    "id": 17,
+    "sentence": "महात्मा गांधी की मृत्यु नई दिल्ली में हुई थी।",
+    "gold": {"subject": "महात्मा गांधी", "predicate": "dbo:deathPlace", "object": "नई दिल्ली"}
+  },
+  {
+    "id": 18,
+    "sentence": "जवाहरलाल नेहरू का निधन नई दिल्ली में हुआ था।",
+    "gold": {"subject": "जवाहरलाल नेहरू", "predicate": "dbo:deathPlace", "object": "नई दिल्ली"}
+  },
+  {
+    "id": 19,
+    "sentence": "अमर्त्य सेन को नोबेल पुरस्कार मिला था।",
+    "gold": {"subject": "अमर्त्य सेन", "predicate": "dbo:award", "object": "नोबेल पुरस्कार"}
+  },
+  {
+    "id": 20,
+    "sentence": "सुनीता विलियम्स एक अमेरिकी अंतरिक्ष यात्री हैं।",
+    "gold": {"subject": "सुनीता विलियम्स", "predicate": "dbo:nationality", "object": "अमेरिकी"}
+  }
+]

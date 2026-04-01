@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# HuggingFace / model weights (never commit these)
+*.bin
+*.safetensors
+*.pt
+*.pth
+models/
+
+# API keys — NEVER commit tokens
+secrets.json
+.env.local
+hf_token.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output files (optional — remove if you want to track results)
+# results/*.json
