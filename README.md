@@ -4,7 +4,7 @@
 **DBpedia Hindi Chapter 2026: Fine-Tuning Indic Models for Hindi Relational Triple Extraction + Human-in-the-Loop Feedback**
 
 > GSoC 2026 Warm-up Project | Nitin Singh | KIIT University  
-> Mentor: [@tiwarisanju18](https://github.com/tiwarisanju18) | Organisation: DBpedia Association
+> Mentor:  Sanju Tiwari| Organisation: DBpedia Association
 
 ---
 
