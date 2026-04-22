@@ -1,0 +1,32 @@
+[
+  {
+    "id": "hin_001",
+    "sentence": "ताजमहल का निर्माण शाहजहाँ ने करवाया था।",
+    "source": "Hindi BenchIE",
+    "domain": "monument"
+  },
+  {
+    "id": "hin_002",
+    "sentence": "सचिन तेंदुलकर का जन्म मुंबई में हुआ था।",
+    "source": "Hindi BenchIE",
+    "domain": "person"
+  },
+  {
+    "id": "hin_003",
+    "sentence": "भारत की राजधानी नई दिल्ली है।",
+    "source": "Hindi BenchIE",
+    "domain": "geography"
+  },
+  {
+    "id": "hin_004",
+    "sentence": "महात्मा गांधी का जन्म पोरबंदर में हुआ था।",
+    "source": "Hindi BenchIE",
+    "domain": "person"
+  },
+  {
+    "id": "hin_005",
+    "sentence": "रामायण की रचना वाल्मीकि ने की थी।",
+    "source": "Hindi BenchIE",
+    "domain": "literature"
+  }
+]

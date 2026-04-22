@@ -1,0 +1,82 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  lint-and-test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.11"]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Cache pip dependencies
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: ${{ runner.os }}-pip-${{ hashFiles('requirements.txt') }}
+          restore-keys: |
+            ${{ runner.os }}-pip-
+
+      - name: Install CPU-only torch (CI doesn't need GPU)
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+
+      - name: Install dependencies
+        run: |
+          pip install --upgrade pip
+          # Skip bitsandbytes on CI (GPU-only library)
+          grep -v bitsandbytes requirements.txt | pip install -r /dev/stdin
+          pip install pytest pytest-cov flake8
+
+      - name: Lint with flake8
+        run: |
+          # Stop on syntax errors and undefined names; warn on style
+          flake8 src/ --count --select=E9,F63,F7,F82 --show-source --statistics
+          flake8 src/ --count --exit-zero --max-line-length=100 --statistics
+
+      - name: Validate data files
+        run: |
+          python -c "
+          import json, sys
+          for path in ['data/test_sentences.json', 'data/gold_annotations.json']:
+              try:
+                  with open(path) as f:
+                      data = json.load(f)
+                  print(f'  OK  {path} ({len(data)} records)')
+              except Exception as e:
+                  print(f'  FAIL {path}: {e}')
+                  sys.exit(1)
+          "
+
+      - name: Run unit tests
+        run: |
+          pytest tests/ -v --cov=src --cov-report=term-missing
+
+      - name: Verify notebooks are valid JSON
+        run: |
+          python -c "
+          import json, glob, sys
+          notebooks = glob.glob('notebooks/*.ipynb') + glob.glob('*.ipynb')
+          for nb in notebooks:
+              try:
+                  json.load(open(nb))
+                  print(f'  OK  {nb}')
+              except Exception as e:
+                  print(f'  FAIL {nb}: {e}')
+                  sys.exit(1)
+          if not notebooks:
+              print('  WARN: No notebooks found')
+          "

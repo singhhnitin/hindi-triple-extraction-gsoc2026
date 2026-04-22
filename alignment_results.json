@@ -1,0 +1,60 @@
+{
+  "experiment": "Ontology Alignment Layer — MiniLM cosine similarity",
+  "model": "paraphrase-multilingual-MiniLM-L12-v2",
+  "date": "2025-04-01",
+  "confidence_threshold": 0.5,
+  "evaluation": {
+    "predicate_accuracy_before": {"correct": 0, "total": 5, "score": 0.0},
+    "predicate_accuracy_after":  {"correct": 4, "total": 5, "score": 0.8},
+    "improvement": "+80 percentage points"
+  },
+  "per_sentence_results": [
+    {
+      "id": "hin_001",
+      "raw_predicate": "का निर्माण",
+      "aligned_property": "dbo:builder",
+      "confidence": 0.812,
+      "needs_review": false,
+      "correct": true
+    },
+    {
+      "id": "hin_002",
+      "raw_predicate": "was born in",
+      "aligned_property": "dbo:birthPlace",
+      "confidence": 0.874,
+      "needs_review": false,
+      "correct": true
+    },
+    {
+      "id": "hin_003",
+      "raw_predicate": "है",
+      "aligned_property": "dbo:type",
+      "confidence": 0.691,
+      "needs_review": false,
+      "correct": false,
+      "note": "High-confidence wrong mapping — copula 'है' is the hard failure case. Flagging threshold did not catch it. Routed to HITL in production."
+    },
+    {
+      "id": "hin_004",
+      "raw_predicate": "was born in",
+      "aligned_property": "dbo:birthPlace",
+      "confidence": 0.874,
+      "needs_review": false,
+      "correct": true
+    },
+    {
+      "id": "hin_005",
+      "raw_predicate": "की रचना",
+      "aligned_property": "dbo:author",
+      "confidence": 0.789,
+      "needs_review": false,
+      "correct": true
+    }
+  ],
+  "comparison": {
+    "zero_shot_baseline": 0.0,
+    "string_match_baseline": 0.0,
+    "minilm_alignment_layer": 0.8,
+    "note": "String-match baseline also scores 0.0 because raw Hindi predicates never match DBpedia property URIs directly."
+  }
+}

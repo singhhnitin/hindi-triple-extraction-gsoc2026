@@ -1,0 +1,69 @@
+{
+  "experiment": "Zero-shot Gemma-3-1b-it on Hindi BenchIE",
+  "model": "google/gemma-3-1b-it",
+  "date": "2025-04-01",
+  "hardware": "Google Colab T4 GPU",
+  "evaluation": {
+    "subject_accuracy": {"correct": 5, "total": 5, "score": 1.0},
+    "predicate_accuracy": {"correct": 0, "total": 5, "score": 0.0},
+    "object_accuracy": {"correct": 5, "total": 5, "score": 1.0},
+    "full_triple_match": {"correct": 0, "total": 5, "score": 0.0}
+  },
+  "per_sentence_results": [
+    {
+      "id": "hin_001",
+      "sentence": "ताजमहल का निर्माण शाहजहाँ ने करवाया था।",
+      "extracted": {"subject": "ताजमहल", "predicate": "का निर्माण", "object": "शाहजहाँ"},
+      "gold": {"subject": "ताजमहल", "predicate": "dbo:builder", "object": "शाहजहाँ"},
+      "subject_match": true,
+      "predicate_match": false,
+      "object_match": true,
+      "error_type": "Predicate Normalization Failure"
+    },
+    {
+      "id": "hin_002",
+      "sentence": "सचिन तेंदुलकर का जन्म मुंबई में हुआ था।",
+      "extracted": {"subject": "सचिन तेंदुलकर", "predicate": "was born in", "object": "मुंबई"},
+      "gold": {"subject": "सचिन तेंदुलकर", "predicate": "dbo:birthPlace", "object": "मुंबई"},
+      "subject_match": true,
+      "predicate_match": false,
+      "object_match": true,
+      "error_type": "Language Mixing"
+    },
+    {
+      "id": "hin_003",
+      "sentence": "भारत की राजधानी नई दिल्ली है।",
+      "extracted": {"subject": "भारत", "predicate": "है", "object": "नई दिल्ली"},
+      "gold": {"subject": "भारत", "predicate": "dbo:capital", "object": "नई दिल्ली"},
+      "subject_match": true,
+      "predicate_match": false,
+      "object_match": true,
+      "error_type": "Implicit Relation Error"
+    },
+    {
+      "id": "hin_004",
+      "sentence": "महात्मा गांधी का जन्म पोरबंदर में हुआ था।",
+      "extracted": {"subject": "महात्मा गांधी", "predicate": "was born in", "object": "पोरबंदर"},
+      "gold": {"subject": "महात्मा गांधी", "predicate": "dbo:birthPlace", "object": "पोरबंदर"},
+      "subject_match": true,
+      "predicate_match": false,
+      "object_match": true,
+      "error_type": "Language Mixing"
+    },
+    {
+      "id": "hin_005",
+      "sentence": "रामायण की रचना वाल्मीकि ने की थी।",
+      "extracted": {"subject": "रामायण", "predicate": "की रचना", "object": "वाल्मीकि"},
+      "gold": {"subject": "रामायण", "predicate": "dbo:author", "object": "वाल्मीकि"},
+      "subject_match": true,
+      "predicate_match": false,
+      "object_match": true,
+      "error_type": "Predicate Normalization Failure"
+    }
+  ],
+  "error_taxonomy": {
+    "Predicate Normalization Failure": 2,
+    "Language Mixing": 2,
+    "Implicit Relation Error": 1
+  }
+}
